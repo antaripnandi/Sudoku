@@ -1,3 +1,4 @@
+
 # Terminal Sudoku
 
 A complete Sudoku game that runs in the terminal, built in Python.
@@ -73,3 +74,7 @@ terminal-sudoku/
 
 This project was built as a Class 12 Computer Science project — plain functions and global
 variables throughout, no classes, no external Sudoku libraries, and no GUI frameworks.
+=======
+# Sudoku
+A terminal-based Sudoku game in Python with random puzzle generation, difficulty levels, and a MySQL-backed leaderboard.
+
